@@ -1,0 +1,1181 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light" />
+  <meta name="description" content="2027年8月，富山、金澤、上高地與兩種便利替代方案四人家庭慢旅行完整攻略。含互動式全區路線圖、完整6天5夜動線、每日雨天備案、東京理科大學數學體驗館資訊與動態預算試算。" />
+  <title>富山 × 金澤 × 上高地／替代案｜2027 完整行程與雨天備案（v5）</title>
+  <style>
+    :root{
+      --ink:#193b3f;--ink-2:#496266;--muted:#6f8486;--cream:#f7f7f1;--white:#fff;--line:#dce6e1;
+      --teal:#1e786f;--teal-dark:#14564f;--light:#e8f4ed;--sun:#f5c76d;--gold:#a46827;--navy:#123f48;
+      --alpine:#2d6a4f;--alpine-light:#e6f2ec;--alt-a:#6d28d9;--alt-a-light:#f5f3ff;
+      --alt-b:#1d4ed8;--alt-b-light:#eff6ff;--tus:#be185d;--rain-bg:#eef6fb;--rain-border:#b7d8ee;--rain-ink:#1d4e6f;
+      --radius:20px;--shadow:0 13px 34px rgba(19,65,66,.07);
+      --r1:#1e786f;--r2:#d97706;--rdown:#b45309;--ra:#7c3aed;--rb:#2563eb;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:88px}
+    body{margin:0;background:var(--cream);font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;color:var(--ink);line-height:1.72;-webkit-font-smoothing:antialiased}
+    a{color:var(--teal)}
+    button,input{font:inherit}
+    .layout{max-width:1160px;margin:auto;padding:0 24px}
+
+    /* Topbar */
+    .topbar{background:rgba(247,247,241,.96);border-bottom:1px solid #e5ebe6;position:sticky;top:0;z-index:30;backdrop-filter:blur(14px)}
+    .topline{min-height:63px;display:flex;align-items:center;justify-content:space-between;gap:14px}
+    .brand{display:flex;align-items:center;gap:10px;font-size:13px;letter-spacing:.08em;font-weight:800;color:var(--navy);white-space:nowrap}
+    .brand-mark{height:30px;width:30px;display:grid;place-items:center;border-radius:10px;background:#d5eae2;color:var(--teal)}
+    .nav{display:flex;gap:13px;flex-wrap:wrap;align-items:center;font-size:13px}
+    .nav a{text-decoration:none;color:#4f696c;font-weight:700}
+    .nav a:hover{color:var(--teal)}
+    .print{border:1px solid #bbd5cd;padding:7px 12px;border-radius:11px;background:white;color:var(--teal);font-weight:700;cursor:pointer}
+
+    /* Hero */
+    .hero{background:#153f47;color:#fff;overflow:hidden;position:relative}
+    .hero-inner{min-height:340px;display:grid;grid-template-columns:1.2fr .8fr;gap:26px;align-items:center;padding-top:40px;padding-bottom:40px}
+    .eyebrow{color:#b9dfd1;font-size:13px;letter-spacing:.2em;font-weight:800}
+    .hero h1{font-family:"Noto Serif TC","Songti TC","PMingLiU",serif;font-size:clamp(30px,4vw,48px);line-height:1.22;letter-spacing:.03em;margin:12px 0 16px;font-weight:800}
+    .hero h1 span{color:#f4d086}
+    .hero-desc{font-size:15px;max-width:560px;color:#d8e9e2;line-height:1.85;margin-bottom:20px}
+    .tag-row{display:flex;flex-wrap:wrap;gap:8px}
+    .tag{padding:6px 12px;border:1px solid rgba(214,238,226,.3);border-radius:100px;color:#e8f7f1;font-size:12px;font-weight:750;background:rgba(255,255,255,.06)}
+    .art{max-width:440px;width:100%;align-self:center;justify-self:end;display:block;filter:drop-shadow(0 15px 25px rgba(0,0,0,.14))}
+
+    /* Plan Switcher */
+    .switcher-wrap{background:#e7efea;border-bottom:1px solid #d2dfd8;padding:14px 0;position:sticky;top:63px;z-index:25}
+    .switcher-inner{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    .switcher-label{font-size:13px;font-weight:800;color:#2e5658}
+    .tab-group{display:flex;background:#d6e4dd;padding:5px;border-radius:15px;gap:6px;flex-wrap:wrap}
+    .tab-btn{border:none;background:transparent;padding:9px 14px;border-radius:10px;font-weight:800;font-size:13px;color:#3b5d5e;cursor:pointer;transition:all .2s;display:inline-flex;align-items:center;gap:6px}
+    .tab-btn:hover{color:#153f47}
+    .tab-btn.active{background:#ffffff;color:var(--teal);box-shadow:0 4px 12px rgba(19,65,66,.12)}
+    .tab-dot{width:8px;height:8px;border-radius:50%;display:inline-block}
+
+    main{padding-top:42px;padding-bottom:74px}
+    .section{margin-bottom:62px}
+    .section-top{display:flex;gap:16px;align-items:end;justify-content:space-between;flex-wrap:wrap;margin-bottom:18px}
+    .section-kicker{font-size:12px;letter-spacing:.15em;text-transform:uppercase;font-weight:850;color:var(--teal);margin-bottom:5px}
+    h2{font-family:"Noto Serif TC","Songti TC",serif;font-size:clamp(23px,2.9vw,32px);line-height:1.27;margin:0}
+    h3{font-size:18.5px;line-height:1.35;margin:0}
+    p{margin:8px 0 0}
+    .micro{font-size:13px;color:var(--muted)}
+
+    /* TUS Math Experience Hall */
+    .tus-card{background:linear-gradient(135deg,#fff5f8 0%,#ffffff 62%);border:2px solid #f2b6cd;border-radius:22px;padding:24px 26px;box-shadow:var(--shadow)}
+    .tus-badge{display:inline-block;background:var(--tus);color:#fff;font-size:11.5px;font-weight:800;padding:4px 11px;border-radius:100px;margin-bottom:8px}
+    .tus-grid{display:grid;grid-template-columns:1.15fr 1fr;gap:20px;margin-top:14px}
+    .tus-table{width:100%;border-collapse:collapse;background:#fff;border:1px solid #f2d0de;border-radius:12px;overflow:hidden;font-size:13.5px}
+    .tus-table th,.tus-table td{padding:10px 13px;border-bottom:1px solid #f5dce6;text-align:left;vertical-align:top}
+    .tus-table th{background:#fdf0f5;color:#8a1645;width:28%;font-weight:800}
+    .tus-table tr:last-child td,.tus-table tr:last-child th{border-bottom:none}
+    .fit-box{background:#fff;border:1px solid #e9d3dc;border-radius:14px;padding:15px 18px;font-size:13.5px;line-height:1.75}
+    .fit-ok{color:#15803d;font-weight:800}
+    .fit-warn{color:#b45309;font-weight:800}
+
+    /* Interactive Route Map */
+    .map-card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:24px;box-shadow:var(--shadow)}
+    .map-controls{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+    .map-btn{border:1.5px solid #cbd9d2;background:#f7faf8;color:#355556;padding:7px 13px;border-radius:100px;font-size:12.5px;font-weight:800;cursor:pointer;transition:all .15s;display:inline-flex;align-items:center;gap:6px}
+    .map-btn:hover{border-color:#8fb4a7}
+    .map-btn.active{background:#153f47;color:#fff;border-color:#153f47}
+    .swatch{width:10px;height:10px;border-radius:50%;display:inline-block}
+    .map-frame{background:#f2f6f3;border:1px solid #d9e5de;border-radius:16px;padding:12px;overflow-x:auto}
+    .route-svg{width:100%;min-width:680px;height:auto;display:block}
+    .route-path{fill:none;stroke-linecap:round;stroke-linejoin:round;transition:opacity .25s ease}
+    .route-path.dimmed{opacity:.13}
+    .route-label-group{transition:opacity .25s ease}
+    .route-label-group.dimmed{opacity:.18}
+    .station-dot{stroke:#fff;stroke-width:2.5}
+    .station-label{font-family:"Noto Sans TC","PingFang TC",sans-serif;font-weight:800;fill:#16383c}
+    .station-sub{font-family:"Noto Sans TC","PingFang TC",sans-serif;font-size:10.5px;font-weight:600;fill:#567274}
+    .map-legend{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin-top:16px;font-size:12.5px;color:#415f61}
+    .legend-item{background:#f6faf7;border:1px solid #e1ebe5;border-radius:11px;padding:9px 12px;display:flex;align-items:flex-start;gap:8px}
+    .legend-line{width:22px;height:4px;border-radius:4px;margin-top:8px;flex:none}
+    .legend-line.dashed{background:repeating-linear-gradient(90deg,currentColor 0 6px,transparent 6px 10px)}
+
+    /* Comparison Table */
+    .comp-table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow)}
+    .comp-table th,.comp-table td{padding:12px 14px;text-align:left;border-bottom:1px solid #e6eee8;font-size:13px;vertical-align:top}
+    .comp-table th{background:#edf4ee;color:#275952;font-weight:800}
+    .comp-table tr:last-child td{border-bottom:none}
+    .comp-table td:first-child{font-weight:800;color:var(--navy);width:14%}
+    .col-highlight{background:#f5fbf8}
+
+    /* 6-Day Summary Tiles */
+    .summary{display:grid;grid-template-columns:repeat(6,1fr);gap:11px;margin-bottom:18px}
+    .daytile{background:var(--white);border:1px solid var(--line);border-radius:17px;padding:14px;box-shadow:var(--shadow);min-height:158px;display:flex;flex-direction:column;gap:7px;text-decoration:none;color:var(--ink);transition:transform .2s}
+    .daytile:hover{transform:translateY(-3px)}
+    .daytile.alpine-tile{border-color:#b8d8c8;background:#f4faf7}
+    .daytile.alta-tile{border-color:#d8ccf8;background:#f8f5ff}
+    .daytile.altb-tile{border-color:#c2dbfc;background:#f3f8ff}
+    .daytile .num{font-size:11px;letter-spacing:.05em;color:var(--teal);font-weight:850}
+    .daytile .ico{font-size:24px;line-height:1}
+    .daytile h3{font-size:15px}
+    .daytile p{font-size:12px;color:var(--muted);line-height:1.48;margin:0}
+
+    .notice{border-radius:16px;border:1px solid #e8dcb6;background:#fff9e8;display:flex;gap:13px;padding:14px 18px;color:#785a28;font-size:13.5px;line-height:1.7;margin-bottom:22px}
+    .notice b{color:#6f4b19}
+
+    /* Day Cards */
+    .day{background:white;border-radius:22px;box-shadow:var(--shadow);border:1px solid var(--line);margin:20px 0;overflow:hidden}
+    .day.alpine-day{border-color:#b5d7c6}
+    .day.alta-day{border-color:#d4c7f7}
+    .day.altb-day{border-color:#bdd8fb}
+    .day-head{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:18px;align-items:center;background:#f0f6f2;padding:20px 26px;border-bottom:1px solid var(--line)}
+    .day.alpine-day .day-head{background:#e7f3ec;border-bottom-color:#c7e2d4}
+    .day.alta-day .day-head{background:#f3efff;border-bottom-color:#dfd5fa}
+    .day.altb-day .day-head{background:#edf5ff;border-bottom-color:#cde1fb}
+    .day-number{width:62px;height:64px;display:flex;align-items:center;justify-content:center;flex-direction:column;border-radius:15px;background:var(--teal);color:#fff;line-height:1.2}
+    .day.alpine-day .day-number{background:var(--alpine)}
+    .day.alta-day .day-number{background:var(--alt-a)}
+    .day.altb-day .day-number{background:var(--alt-b)}
+    .day-number small{font-size:10px;letter-spacing:.12em;font-weight:800;opacity:.88}
+    .day-number strong{font-size:24px;font-family:Georgia,serif}
+    .day-head .date{font-size:12px;color:#557870;font-weight:800;margin-bottom:3px}
+    .day-head h3{font-family:"Noto Serif TC","Songti TC",serif;font-size:20.5px}
+    .day-head p{font-size:13px;color:var(--muted);margin:3px 0 0}
+    .pill{border:1px solid #bfddd2;background:white;color:#377b6c;padding:6px 12px;border-radius:100px;font-weight:800;font-size:12px;white-space:nowrap}
+    .day-body{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(260px,.95fr);gap:24px;padding:22px 26px 24px}
+
+    .timeline{position:relative;display:grid;gap:0}
+    .event{display:grid;grid-template-columns:108px 21px 1fr;min-height:56px;gap:10px;align-items:start;position:relative}
+    .event:not(:last-child):before{content:"";position:absolute;left:128px;top:19px;bottom:-1px;width:2px;background:#dfebe3}
+    .when{font-size:12px;font-weight:850;color:#43746d;padding-top:3px;white-space:nowrap;font-variant-numeric:tabular-nums}
+    .dot{width:10px;height:10px;border-radius:50%;background:#80b4a1;border:2px solid white;box-shadow:0 0 0 2px #c2dfd2;margin:6px 0 0 4px;z-index:1}
+    .event.major .dot{background:#eeae47;box-shadow:0 0 0 2px #f7dfad}
+    .event.tus-ev .dot{background:#be185d;box-shadow:0 0 0 2px #f5b8d0}
+    .what{padding:0 0 16px}
+    .what strong{display:block;font-size:14.5px;color:#244d4c}
+    .what p{font-size:13px;line-height:1.57;color:#6c7e79;margin:2px 0 0}
+    .merge-badge{display:inline-block;font-size:11px;font-weight:800;background:#e6f3ec;color:#1e6e5c;padding:2px 8px;border-radius:6px;margin-left:6px;vertical-align:middle}
+
+    .side-stack{display:flex;flex-direction:column;gap:12px;align-self:start}
+    .side{background:#f6f9f6;border:1px solid #e6eee8;border-radius:16px;padding:16px}
+    .side-title{font-weight:850;color:#1c605b;margin-bottom:6px;font-size:13.5px}
+    .side p{font-size:13px;color:#5c7572;line-height:1.7;margin:0}
+    .rain-box{background:var(--rain-bg);border:1.5px solid var(--rain-border);border-radius:16px;padding:15px 16px}
+    .rain-title{font-weight:850;color:var(--rain-ink);margin-bottom:6px;font-size:13.5px;display:flex;align-items:center;gap:6px}
+    .rain-box p{font-size:13px;color:#2c5673;line-height:1.68;margin:0}
+    .side-links{display:flex;flex-wrap:wrap;gap:7px;margin-top:10px}
+    .side-links a{background:#fff;border:1px solid #d9e6df;text-decoration:none;color:#397b72;font-size:12px;font-weight:800;padding:4px 9px;border-radius:9px}
+
+    /* Transport & Lodging */
+    .two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+    .panel{background:white;border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:var(--shadow)}
+    .panel h3{margin-bottom:10px}
+    .panel p{font-size:13.5px;color:#5b736e}
+    .hotel-card{border:1.5px solid #cde0d6;background:#f9fcfa}
+    .hotel-meta{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+    .hotel-chip{font-size:11.5px;font-weight:800;background:#e6f3ec;color:var(--teal);padding:3px 9px;border-radius:8px}
+    .route{display:flex;align-items:center;flex-wrap:wrap;gap:7px;margin:12px 0}
+    .station{padding:6px 10px;background:#eaf4ef;border:1px solid #d2e6db;border-radius:10px;color:#336f65;font-size:12.5px;font-weight:850}
+    .arrow{color:#789c8d;font-size:17px}
+    .fare-box{margin-top:12px;padding:12px 14px;border-radius:12px;background:#f2f7f4;border:1px solid #d7e5dd;font-size:13px;color:#244d4c}
+    .fare-box strong{color:#15584f}
+    .seg-list{margin:10px 0 0;padding-left:18px;font-size:13.5px;color:#466163}
+    .seg-list li{margin-bottom:6px}
+
+    /* Budget */
+    .price-card{background:#173f45;color:#fff;border-radius:21px;padding:26px 28px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    .price-card .label{font-weight:800;font-size:13px;color:#b6d9d0;letter-spacing:.06em}
+    .price-card .total{font-size:clamp(30px,3.8vw,44px);font-family:Georgia,serif;line-height:1.25;margin:6px 0}
+    .price-card .sub{color:#d1e4db;font-size:13px}
+    .price-card .focus{border-radius:14px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);padding:13px 18px;font-weight:800}
+    .cost-table{width:100%;border-collapse:collapse;margin-top:16px;background:white;overflow:hidden;border-radius:15px;border:1px solid var(--line)}
+    .cost-table th,.cost-table td{padding:12px 16px;text-align:left;border-bottom:1px solid #e4ece5;font-size:13.5px}
+    .cost-table th{background:#edf4ee;color:#376c63;font-size:13px}
+    .cost-table td:last-child,.cost-table th:last-child{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+    .cost-table tr:last-child td{border-bottom:none}
+    .cost-table tfoot td{font-weight:900;color:#1b625b;background:#f1f7f2}
+
+    /* Checklist */
+    .checklist{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    .check{background:white;border:1px solid var(--line);border-radius:14px;padding:13px 16px;display:flex;gap:12px;align-items:start;cursor:pointer}
+    .check input{width:19px;height:19px;accent-color:#267f71;flex:none;margin-top:3px}
+    .check span{font-weight:700;font-size:14px;display:block}
+    .check small{font-size:12px;color:#78908a;line-height:1.55;display:block;font-weight:400;margin-top:3px}
+    .check:has(input:checked){background:#eaf5ed;border-color:#9dd0b5}
+    .check:has(input:checked) span{text-decoration:line-through;color:#769084}
+    .links{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+    .links a{color:var(--teal);font-size:13px;text-decoration:none;background:#e6f0ea;border:1px solid #d0e3d6;padding:8px 13px;border-radius:11px;font-weight:750}
+
+    .foot{background:#173f45;color:#d7ebe2;padding:28px 0 36px;font-size:12px}
+    .foot .layout{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    .foot b{font-size:16px;color:white}
+
+    @media(max-width:960px){.summary{grid-template-columns:repeat(3,1fr)}}
+    @media(max-width:860px){
+      .nav a{display:none}
+      .switcher-wrap{position:static}
+      .hero-inner,.tus-grid,.two,.checklist,.day-body{grid-template-columns:1fr}
+      .art{width:70%;max-width:340px;justify-self:center}
+    }
+    @media(max-width:580px){
+      .layout{padding-left:16px;padding-right:16px}
+      .hero h1{font-size:30px}
+      .summary{grid-template-columns:repeat(2,1fr)}
+      .day-head{padding:16px 14px;gap:10px;grid-template-columns:auto 1fr}
+      .pill{grid-column:2;justify-self:start}
+      .day-number{width:52px;height:56px}
+      .day-body{padding:16px 14px}
+      .event{grid-template-columns:84px 19px minmax(0,1fr);gap:7px}
+      .event:not(:last-child):before{left:99px}
+      .when{font-size:11px;white-space:normal}
+      .comp-table th,.comp-table td,.cost-table th,.cost-table td{padding:9px 8px;font-size:12px}
+    }
+    @media print{
+      .topbar,.print,.switcher-wrap,.map-controls{display:none!important}
+      body{background:white;font-size:11px}
+      .hero,.price-card,.rain-box,.tus-card{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+      .day,.panel,.daytile,.map-card{box-shadow:none;break-inside:avoid}
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="layout topline">
+      <div class="brand"><span class="brand-mark">山</span> TOYAMA × KAMIKOCHI × TUS · 2027</div>
+      <nav class="nav" aria-label="頁面導覽">
+        <a href="#tus">數學體驗館</a>
+        <a href="#routemap">互動路線圖</a>
+        <a href="#compare">四方案比較</a>
+        <a href="#days">完整六天行程</a>
+        <a href="#lodging">交通與住宿</a>
+        <a href="#budget">預算試算</a>
+        <a href="#tickets">檢查清單</a>
+        <button class="print" onclick="window.print()" type="button">列印 / PDF</button>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="layout hero-inner">
+      <div>
+        <div class="eyebrow">FAMILY SUMMER JOURNEY · 6 DAYS / 5 NIGHTS · COMPLETE EDITION</div>
+        <h1>富山 <span>×</span> 金澤 <span>×</span> 上高地／替代案<br>完整行程與雨天備案</h1>
+        <div class="hero-desc">2027 年 8/2（一）～ 8/7（六）四人家庭不開車慢旅。一次整合上高地兩版本、宇奈月溫泉與輕井澤兩大便利替代案、每日專屬雨天備案，以及東京理科大學數學體驗館參觀規劃。</div>
+        <div class="tag-row">
+          <span class="tag">2027.08.02 週一 → 08.07 週六</span>
+          <span class="tag">4 位大人 · 全程大眾運輸</span>
+          <span class="tag">每日完整雨天備案</span>
+          <span class="tag">含互動式路線圖</span>
+        </div>
+      </div>
+      <svg class="art" viewBox="0 0 570 350" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="北阿爾卑斯山脈與溪流插畫">
+        <circle cx="430" cy="96" r="62" fill="#F3C975" opacity=".93"/>
+        <path d="M18 254L150 74L228 160L308 62L498 255L554 262V315H18V254Z" fill="#7FA996"/>
+        <path d="M90 226L150 74L228 160L239 148L308 62L474 250L532 276V315H80L90 226Z" fill="#5E917F"/>
+        <path d="M130 104L150 74L172 105L158 101L151 118L143 100L130 104Z" fill="#E9F5EB"/>
+        <path d="M286 90L308 62L330 90L314 85L307 103L298 84L286 90Z" fill="#EFF6E8"/>
+        <path d="M10 255C121 226 219 265 303 251C405 234 477 243 568 224V350H10V255Z" fill="#3B7B77"/>
+        <path d="M1 295C107 282 223 311 333 289C450 264 508 285 570 279V350H1V295Z" fill="#2A6B6E"/>
+        <g transform="translate(295 206)"><rect x="7" y="34" width="96" height="78" fill="#F7E8C5"/><path d="M0 38L55 0L111 38H0Z" fill="#D47758"/><rect x="45" y="67" width="23" height="45" fill="#4D7770"/><rect x="19" y="53" width="19" height="23" fill="#75968E"/><rect x="77" y="53" width="18" height="23" fill="#75968E"/></g>
+      </svg>
+    </div>
+  </section>
+
+  <!-- Sticky Plan Switcher -->
+  <div class="switcher-wrap">
+    <div class="layout switcher-inner">
+      <div class="switcher-label">🧭 切換檢視四套完整 6 天行程（含雨天備案）與預算：</div>
+      <div class="tab-group" role="tablist" aria-label="四方案切換">
+        <button type="button" class="tab-btn active" id="btn-plan1" onclick="switchPlan('plan1')" role="tab" aria-selected="true"><span class="tab-dot" style="background:var(--alpine)"></span>版本一：上高地 2 晚</button>
+        <button type="button" class="tab-btn" id="btn-plan2" onclick="switchPlan('plan2')" role="tab" aria-selected="false"><span class="tab-dot" style="background:var(--teal)"></span>版本二：上高地 1 晚</button>
+        <button type="button" class="tab-btn" id="btn-alta" onclick="switchPlan('alta')" role="tab" aria-selected="false"><span class="tab-dot" style="background:var(--alt-a)"></span>替代 A：宇奈月溫泉 2 晚</button>
+        <button type="button" class="tab-btn" id="btn-altb" onclick="switchPlan('altb')" role="tab" aria-selected="false"><span class="tab-dot" style="background:var(--alt-b)"></span>替代 B：長野＋輕井澤 2 晚</button>
+      </div>
+    </div>
+  </div>
+
+  <main class="layout">
+    <!-- SECTION 1: TUS MATH EXPERIENCE HALL -->
+    <section id="tus" class="section">
+      <div class="section-top">
+        <div>
+          <div class="section-kicker">TOKYO UNIVERSITY OF SCIENCE · SPECIAL STOP</div>
+          <h2>東京理科大學 數學體驗館（參觀時間與銜接提醒）</h2>
+        </div>
+        <div class="micro"><a href="https://www.tus.ac.jp/mse/taikenkan/" target="_blank" rel="noopener">前往數學體驗館官網確認最新開館行事曆 ↗</a></div>
+      </div>
+
+      <div class="tus-card">
+        <span class="tus-badge">免費入場 · 10 人以下免預約 · 全室內不怕雨</span>
+        <h3>神樂坂校區 近代科學資料館 地下 1 樓（從池袋搭地鐵有樂町線直達僅約 10 分鐘）</h3>
+        <div class="tus-grid">
+          <table class="tus-table">
+            <tr><th>開館時間</th><td><strong>週三、週四、週五：</strong>12:00～16:00<br><strong>週六：</strong>10:00～16:00（閉館前 10 分鐘開始離場引導）</td></tr>
+            <tr><th>休館日</th><td><strong>週日、週一、週二、國定假日</strong>，以及大學休業日（包含 8 月中旬一齊休業與年底年初）</td></tr>
+            <tr><th>交通位置</th><td>東京都新宿區神樂坂 1-3<br>JR 總武線「飯田橋」西口步行 4 分 ／ Metro 飯田橋 B3 出口步行 3 分</td></tr>
+            <tr><th>入場與預約</th><td><strong>免費</strong>；10 人以下一般參觀免預約，現場入口登記即可（即使行事曆有團體時段仍開放一般遊客）。</td></tr>
+          </table>
+
+          <div class="fit-box">
+            <strong>📅 8/7（六）返抵東京當天銜接評估：</strong><br>
+            • <span class="fit-ok">替代 B（輕井澤 2 晚）最從容：</span>8/7 早上搭北陸新幹線約 1 小時直達大宮／東京，中午前放好行李，<strong>13:00～15:50 可完整參觀</strong>。<br>
+            • <span class="fit-ok">替代 A（宇奈月 2 晚）可行：</span>8/7 早上 09:00 前搭新幹線出發，約 12:00 抵東京，下午 13:30～15:50 順遊參觀。<br>
+            • <span class="fit-warn">上高地版本較緊湊：</span>下山轉乘抵新宿／池袋多為 14:00～16:30，建議將數學體驗館改排在東京後續的週三～週六。<br>
+            <small style="color:#6f8486">※ 因 8/7 接近 8 月中旬大學一齊休業期間，出發前請務必再確認官網 Event Calendar 是否臨時休館。</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: INTERACTIVE ROUTE MAP -->
+    <section id="routemap" class="section">
+      <div class="section-top">
+        <div>
+          <div class="section-kicker">INTERACTIVE ROUTE MAP</div>
+          <h2>全區交通路線示意圖（含上高地雙路線與兩大替代案）</h2>
+        </div>
+        <div class="micro">點擊下方按鈕可單獨突顯特定路線，方便全家討論動線</div>
+      </div>
+
+      <div class="map-card">
+        <div class="map-controls" role="group" aria-label="路線篩選">
+          <button type="button" class="map-btn active" onclick="filterRoutes('all', this)">顯示全部路線</button>
+          <button type="button" class="map-btn" onclick="filterRoutes('r1', this)"><span class="swatch" style="background:var(--r1)"></span>去程① 高山／平湯 → 上高地</button>
+          <button type="button" class="map-btn" onclick="filterRoutes('r2', this)"><span class="swatch" style="background:var(--r2)"></span>去程② 長野／松本 → 上高地</button>
+          <button type="button" class="map-btn" onclick="filterRoutes('rdown', this)"><span class="swatch" style="background:var(--rdown)"></span>下山回程 → 松本 → 池袋</button>
+          <button type="button" class="map-btn" onclick="filterRoutes('ra', this)"><span class="swatch" style="background:var(--ra)"></span>替代 A：宇奈月溫泉／黑部峽谷</button>
+          <button type="button" class="map-btn" onclick="filterRoutes('rb', this)"><span class="swatch" style="background:var(--rb)"></span>替代 B：長野善光寺／輕井澤</button>
+        </div>
+
+        <div class="map-frame">
+          <svg class="route-svg" viewBox="0 0 960 465" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="富山至上高地與兩種替代路線示意圖">
+            <rect width="960" height="465" rx="12" fill="#f3f8f4"/>
+            <path d="M0 0 H430 Q360 70 250 110 Q140 150 0 185 Z" fill="#dfeff0" opacity=".7"/>
+            <text x="65" y="42" font-size="12" font-weight="800" fill="#5e8c92" opacity=".8">日本海（富山灣）</text>
+            <path d="M295 270 L345 185 L385 245 L420 195 L465 280 Z" fill="#d9e7dc" opacity=".8"/>
+            <text x="380" y="218" font-size="11" font-weight="800" fill="#577d66" text-anchor="middle" opacity=".85">北阿爾卑斯</text>
+
+            <!-- Base Day-trip lines -->
+            <path d="M120 175 L190 150 L265 135" fill="none" stroke="#9db5b0" stroke-width="2.5" stroke-dasharray="4 5"/>
+
+            <!-- Route RB -->
+            <path class="route-path" data-route="rb" d="M265 135 Q430 95 575 160 L725 225 Q810 265 885 335" stroke="#2563eb" stroke-width="5" stroke-dasharray="10 6"/>
+            <!-- Route RA -->
+            <path class="route-path" data-route="ra" d="M265 135 L395 100 L420 128" stroke="#7c3aed" stroke-width="5.5"/>
+            <path class="route-path" data-route="ra" d="M395 100 Q555 68 725 225 Q810 270 885 335" stroke="#7c3aed" stroke-width="3.5" stroke-dasharray="6 6" opacity=".85"/>
+            <!-- Route R2 -->
+            <path class="route-path" data-route="r2" d="M265 135 Q430 110 575 160 L545 275 L405 315" stroke="#d97706" stroke-width="5" stroke-dasharray="8 6"/>
+            <!-- Route R1 -->
+            <path class="route-path" data-route="r1" d="M265 135 L250 325 L335 335 L405 315" stroke="#1e786f" stroke-width="6"/>
+            <!-- Route RDOWN -->
+            <path class="route-path" data-route="rdown" d="M405 315 L475 300 L545 275 L745 365 L885 335" stroke="#b45309" stroke-width="5.5"/>
+
+            <!-- Badges -->
+            <g class="route-label-group" data-route="r1">
+              <rect x="130" y="230" width="132" height="24" rx="12" fill="#1e786f"/>
+              <text x="196" y="246" text-anchor="middle" font-size="11" font-weight="800" fill="#fff">去程① 推薦高速巴士</text>
+            </g>
+            <g class="route-label-group" data-route="r2">
+              <rect x="442" y="102" width="124" height="24" rx="12" fill="#d97706"/>
+              <text x="504" y="118" text-anchor="middle" font-size="11" font-weight="800" fill="#fff">去程② 新幹線＋特急</text>
+            </g>
+            <g class="route-label-group" data-route="rdown">
+              <rect x="592" y="328" width="136" height="24" rx="12" fill="#b45309"/>
+              <text x="660" y="344" text-anchor="middle" font-size="11" font-weight="800" fill="#fff">下山 特急あずさ返京</text>
+            </g>
+            <g class="route-label-group" data-route="ra">
+              <rect x="295" y="54" width="138" height="24" rx="12" fill="#7c3aed"/>
+              <text x="364" y="70" text-anchor="middle" font-size="11" font-weight="800" fill="#fff">替代A 電車直達宇奈月</text>
+            </g>
+            <g class="route-label-group" data-route="rb">
+              <rect x="640" y="176" width="142" height="24" rx="12" fill="#2563eb"/>
+              <text x="711" y="192" text-anchor="middle" font-size="11" font-weight="800" fill="#fff">替代B 全程新幹線輕井澤</text>
+            </g>
+
+            <!-- Stations -->
+            <circle class="station-dot" cx="120" cy="175" r="7" fill="#648381"/>
+            <text class="station-label" x="120" y="200" text-anchor="middle" font-size="13">金澤</text>
+            <text class="station-sub" x="120" y="215" text-anchor="middle">Day 2</text>
+
+            <circle class="station-dot" cx="190" cy="150" r="6" fill="#648381"/>
+            <text class="station-label" x="190" y="138" text-anchor="middle" font-size="12">高岡／雨晴</text>
+
+            <circle class="station-dot" cx="265" cy="135" r="11" fill="#153f47"/>
+            <text class="station-label" x="265" y="114" text-anchor="middle" font-size="15">富山</text>
+            <text class="station-sub" x="265" y="160" text-anchor="middle">基地（住3～4晚）</text>
+
+            <circle class="station-dot" cx="395" cy="100" r="8" fill="#7c3aed"/>
+            <text class="station-label" x="410" y="96" font-size="13" fill="#5b21b6">宇奈月溫泉</text>
+            <circle class="station-dot" cx="420" cy="128" r="6" fill="#7c3aed"/>
+            <text class="station-sub" x="432" y="132" fill="#5b21b6">黑部峽谷小火車</text>
+
+            <circle class="station-dot" cx="250" cy="325" r="8" fill="#1e786f"/>
+            <text class="station-label" x="250" y="352" text-anchor="middle" font-size="13">高山</text>
+            <text class="station-sub" x="250" y="368" text-anchor="middle">巴士約2h20m</text>
+
+            <circle class="station-dot" cx="335" cy="335" r="7.5" fill="#1e786f"/>
+            <text class="station-label" x="335" y="362" text-anchor="middle" font-size="13">平湯溫泉</text>
+            <text class="station-sub" x="335" y="378" text-anchor="middle">接駁約25m</text>
+
+            <circle class="station-dot" cx="405" cy="315" r="12" fill="#2d6a4f"/>
+            <text class="station-label" x="405" y="294" text-anchor="middle" font-size="15" fill="#1e4d38">上高地</text>
+            <text class="station-sub" x="405" y="344" text-anchor="middle">住1～2晚避暑</text>
+
+            <circle class="station-dot" cx="475" cy="300" r="6" fill="#b45309"/>
+            <text class="station-sub" x="475" y="320" text-anchor="middle">新島島</text>
+
+            <circle class="station-dot" cx="545" cy="275" r="9" fill="#b45309"/>
+            <text class="station-label" x="545" y="256" text-anchor="middle" font-size="13.5">松本</text>
+            <text class="station-sub" x="545" y="298" text-anchor="middle">轉特急あずさ</text>
+
+            <circle class="station-dot" cx="575" cy="160" r="9" fill="#2563eb"/>
+            <text class="station-label" x="575" y="142" text-anchor="middle" font-size="13.5">長野（善光寺）</text>
+
+            <circle class="station-dot" cx="725" cy="225" r="9" fill="#2563eb"/>
+            <text class="station-label" x="725" y="207" text-anchor="middle" font-size="13.5" fill="#1d4ed8">輕井澤</text>
+            <text class="station-sub" x="725" y="248" text-anchor="middle">海拔1,000m避暑</text>
+
+            <circle class="station-dot" cx="745" cy="365" r="7" fill="#b45309"/>
+            <text class="station-label" x="745" y="390" text-anchor="middle" font-size="12.5">新宿</text>
+
+            <circle class="station-dot" cx="885" cy="335" r="12" fill="#153f47"/>
+            <text class="station-label" x="885" y="313" text-anchor="middle" font-size="15">東京池袋</text>
+            <text class="station-sub" x="885" y="362" text-anchor="middle">8/7 終點</text>
+
+            <circle class="station-dot" cx="855" cy="395" r="7" fill="#be185d"/>
+            <text class="station-label" x="845" y="420" text-anchor="middle" font-size="12" fill="#be185d">飯田橋（數學體驗館）</text>
+          </svg>
+        </div>
+
+        <div class="map-legend">
+          <div class="legend-item"><span class="legend-line" style="background:var(--r1)"></span><div><strong>去程① 推薦：</strong>富山 → 高山 → 平湯 → 上高地（約 4～4.5h｜每人 ¥6,600～7,300）</div></div>
+          <div class="legend-item"><span class="legend-line dashed" style="color:var(--r2)"></span><div><strong>去程② 鐵道：</strong>富山 → 長野 → 松本 → 上高地（約 4～4.5h｜每人 ¥7,500～12,000+）</div></div>
+          <div class="legend-item"><span class="legend-line" style="background:var(--rdown)"></span><div><strong>下山回程：</strong>上高地 → 新島島 → 松本 → 新宿 → 池袋（約 4.5～5h｜每人 ¥10,300～11,300）</div></div>
+          <div class="legend-item"><span class="legend-line" style="background:var(--ra)"></span><div><strong>替代 A：</strong>富山 → 宇奈月溫泉／黑部峽谷 → 新幹線回東京（免長途山路巴士）</div></div>
+          <div class="legend-item"><span class="legend-line dashed" style="color:var(--rb)"></span><div><strong>替代 B：</strong>富山 → 長野善光寺 → 輕井澤 → 池袋（全程新幹線、大行李免宅配）</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: 4-PLAN COMPARISON -->
+    <section id="compare" class="section">
+      <div class="section-top">
+        <div>
+          <div class="section-kicker">FOUR-PLAN COMPARISON</div>
+          <h2>四種行程方案快速對照表（皆為 6 天 5 夜）</h2>
+        </div>
+        <div class="micro">前三天（8/2～8/4）皆住富山；後三天依選擇分流</div>
+      </div>
+
+      <div style="overflow-x:auto">
+        <table class="comp-table">
+          <thead>
+            <tr>
+              <th>比較維度</th>
+              <th>版本一：上高地 2 晚</th>
+              <th>版本二：上高地 1 晚</th>
+              <th>替代 A：宇奈月溫泉 2 晚</th>
+              <th>替代 B：長野＋輕井澤 2 晚</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>住宿分配</td>
+              <td>富山 3 晚 ＋ 上高地 2 晚</td>
+              <td>富山 4 晚 ＋ 上高地 1 晚</td>
+              <td>富山 3 晚 ＋ 宇奈月 2 晚</td>
+              <td>富山 3 晚 ＋ 輕井澤 2 晚</td>
+            </tr>
+            <tr>
+              <td>交通轉乘體感</td>
+              <td>較多段（巴士＋接駁＋回程特急）</td>
+              <td>較多段（同左）</td>
+              <td>中等偏輕鬆（電車直達溫泉鄉＋新幹線返京）</td>
+              <td><strong>最輕鬆</strong>（全程北陸新幹線直達）</td>
+            </tr>
+            <tr>
+              <td>大行李處理</td>
+              <td>8/4 晚由富山宅配至池袋</td>
+              <td>8/5 晚由富山宅配至池袋</td>
+              <td>可直接帶上電車／新幹線，免宅配</td>
+              <td>可直接帶上新幹線，<strong>免宅配</strong></td>
+            </tr>
+            <tr>
+              <td>8/7 銜接數學體驗館</td>
+              <td>較趕（建議改排東京後續週三～六）</td>
+              <td>較趕（建議改排東京後續週三～六）</td>
+              <td><strong>可行</strong>（早班新幹線返京，下午參觀）</td>
+              <td><strong>最從容</strong>（中午前返京，下午完整參觀）</td>
+            </tr>
+            <tr>
+              <td>雨天彈性</td>
+              <td>山區大雨以遊客中心、咖啡廳、泡湯為主</td>
+              <td>富山日雨天彈性高，山區同左</td>
+              <td>小火車可加價坐有窗車廂，亦有室內美術館</td>
+              <td><strong>極佳</strong>（Outlet 遮雨連廊、美術館、溫泉）</td>
+            </tr>
+            <tr>
+              <td>四人總預算估算</td>
+              <td><strong>¥370,000～510,000</strong></td>
+              <td><strong>¥355,000～495,000</strong></td>
+              <td><strong>¥365,000～505,000</strong></td>
+              <td><strong>¥390,000～545,000</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- SECTION 4: DYNAMIC 6-DAY ITINERARY + RAINY DAY BACKUPS -->
+    <section id="days" class="section">
+      <div class="section-top">
+        <div>
+          <div class="section-kicker" id="plan-kicker">PLAN 01 · FULL 6-DAY ITINERARY</div>
+          <h2 id="plan-heading">版本一：富山 3 晚 ＋ 上高地 2 晚（完整 6 天與雨天備案）</h2>
+        </div>
+        <div class="micro" id="plan-subtitle">每一天皆已配置專屬「☔ 雨天備案」，可直接切換上方頁籤比較</div>
+      </div>
+
+      <div class="summary" id="summary-tiles"></div>
+      <div class="notice" id="plan-notice"></div>
+      <div id="itinerary-container"></div>
+    </section>
+
+    <!-- SECTION 5: TRANSPORT & LODGING DETAILS -->
+    <section id="lodging" class="section">
+      <div class="section-top">
+        <div>
+          <div class="section-kicker">TRANSPORT & LODGING DETAILS</div>
+          <h2>上高地交通全解析（上山雙路線 ＋ 下山回程）與住宿建議</h2>
+        </div>
+        <div class="micro">費用皆為大人單程估算；2027 年實際票價與時刻請依官方公告為準</div>
+      </div>
+
+      <div class="two">
+        <div class="panel">
+          <h3>🚌 上山路線①：經高山／平湯溫泉（最推薦、順路省錢）</h3>
+          <div class="route">
+            <span class="station">富山站前</span><span class="arrow">›</span>
+            <span class="station">高山</span><span class="arrow">›</span>
+            <span class="station">平湯溫泉</span><span class="arrow">›</span>
+            <span class="station">上高地</span>
+          </div>
+          <ul class="seg-list">
+            <li><strong>富山 → 高山濃飛巴士中心：</strong>高速巴士約 2 小時 20～25 分，約 ¥3,500～4,200（建議提前預約）。</li>
+            <li><strong>高山 → 平湯溫泉 → 上高地：</strong>路線巴士約 60 分至平湯，轉接駁巴士約 25 分進上高地（平湯→上高地 ¥1,500、免預約；高山～上高地合計約 ¥3,100）。</li>
+          </ul>
+          <div class="fare-box">
+            <strong>時間估算：</strong>含轉乘緩衝約 <strong>4～4.5 小時</strong><br>
+            <strong>費用估算：</strong>每人約 <strong>¥6,600～7,300</strong> ／ 四人合計約 <strong>¥26,400～29,200</strong>
+          </div>
+        </div>
+
+        <div class="panel">
+          <h3>🚄 上山路線②：經長野／松本（全鐵道為主、不易暈車）</h3>
+          <div class="route">
+            <span class="station">富山</span><span class="arrow">›</span>
+            <span class="station">長野</span><span class="arrow">›</span>
+            <span class="station">松本</span><span class="arrow">›</span>
+            <span class="station">上高地</span>
+          </div>
+          <ul class="seg-list">
+            <li><strong>富山 → 長野 → 松本：</strong>北陸新幹線約 50～60 分，轉 JR 特急「しなの」約 50～55 分。</li>
+            <li><strong>松本 → 上高地：</strong>松本電鐵（往新島島 ¥710，僅收現金）轉 Alpico 巴士約 1 小時 45 分（電車＋巴士約 ¥3,710；直達巴士約 ¥4,600）。</li>
+          </ul>
+          <div class="fare-box">
+            <strong>時間估算：</strong>含轉乘約 <strong>4～4.5 小時</strong><br>
+            <strong>費用估算：</strong>每人約 <strong>¥7,500～12,000+</strong> ／ 四人合計約 <strong>¥38,000～48,000</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel" style="margin-top:16px;border-color:#b5d7c6;background:#f7fcf9">
+        <h3>⬇️ 下山回程：上高地 → 松本 → 新宿 → 東京池袋（上高地版本共用）</h3>
+        <div class="route">
+          <span class="station">上高地</span><span class="arrow">›</span>
+          <span class="station">新島島</span><span class="arrow">›</span>
+          <span class="station">松本車站</span><span class="arrow">›</span>
+          <span class="station">新宿</span><span class="arrow">›</span>
+          <span class="station">池袋</span>
+        </div>
+        <ul class="seg-list">
+          <li><strong>上高地 → 新島島 → 松本：</strong>Alpico 接駁巴士（約 65 分）轉松本電鐵上高地線（約 30 分），全程約 1 小時 45 分，每人約 ¥3,710（巴士段建議提前預約）。</li>
+          <li><strong>松本 → 新宿 → 池袋：</strong>JR 中央線特急「あずさ（Azusa）」至新宿約 2 小時 40 分（全車指定席），轉 JR 山手線 8 分達池袋，每人約 ¥6,620～7,500。</li>
+        </ul>
+        <div class="fare-box">
+          <strong>下山總時間：</strong>含等車轉乘約 <strong>4.5～5 小時</strong>　｜　
+          <strong>下山總費用：</strong>每人約 <strong>¥10,300～11,300</strong> ／ 四人合計約 <strong>¥41,200～45,200</strong>
+        </div>
+      </div>
+
+      <div class="two" style="margin-top:16px">
+        <div class="panel hotel-card">
+          <h3>♨️ 上高地住宿建議 1：上高地西糸屋山莊</h3>
+          <div class="hotel-meta"><span class="hotel-chip">河童橋步行 3～5 分</span><span class="hotel-chip">山景大浴場</span><span class="hotel-chip">連住 2 晚預算最友善</span></div>
+          <p>上高地核心區內價格相對親民的經典溫泉山莊，早鳥或特定方案較有機會貼近每人每晚 ¥10,000～14,000。</p>
+          <div class="side-links"><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=上高地西糸屋山荘">地圖位置 ↗</a></div>
+        </div>
+        <div class="panel hotel-card">
+          <h3>♨️ 上高地住宿建議 2：上高地白樺莊飯店</h3>
+          <div class="hotel-meta"><span class="hotel-chip">緊鄰河童橋畔</span><span class="hotel-chip">展望大浴場</span><span class="hotel-chip">景觀露台</span></div>
+          <p>就在河童橋第一排，推門即見梓川與穗高連峰；建議比對四人同房或一泊朝食／素泊方案控制單價。</p>
+          <div class="side-links"><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=ホテル白樺荘+上高地">地圖位置 ↗</a></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: DYNAMIC BUDGET -->
+    <section id="budget" class="section">
+      <div class="section-top">
+        <div>
+          <div class="section-kicker">BUDGET ESTIMATE</div>
+          <h2 id="budget-title">版本一 四人旅費預算試算</h2>
+        </div>
+        <div class="micro">日圓 · 四位大人合計 · 隨上方切換自動更新</div>
+      </div>
+
+      <div class="price-card">
+        <div>
+          <div class="label" id="budget-label">版本一（富山 3 晚 ＋ 上高地 2 晚，共 6 天 5 夜）預估總費用</div>
+          <div class="total" id="budget-total">¥370,000～510,000</div>
+          <div class="sub" id="budget-sub">含東京往返長途交通、雙床房與山區溫泉住宿、大行李宅配及 6 天餐食。</div>
+        </div>
+        <div class="focus">
+          建議目標預算<br>
+          <span style="font-size:22px;color:#f8da92" id="budget-target">¥415,000～455,000</span>
+        </div>
+      </div>
+
+      <table class="cost-table">
+        <thead><tr><th>項目</th><th>說明</th><th>四人合計估算</th></tr></thead>
+        <tbody id="budget-tbody"></tbody>
+        <tfoot><tr><td colspan="2">總計（四捨五入）</td><td id="budget-foot">約 ¥370,000～510,000</td></tr></tfoot>
+      </table>
+    </section>
+
+    <!-- SECTION 7: CHECKLIST -->
+    <section id="tickets" class="section">
+      <div class="section-top">
+        <div>
+          <div class="section-kicker">BEFORE YOU GO</div>
+          <h2>訂票與出發前檢查清單</h2>
+        </div>
+        <div class="micro" id="doneCount">已完成 0 / 9 項</div>
+      </div>
+
+      <div class="checklist">
+        <label class="check"><input type="checkbox" data-task="tus_cal"><div><span>確認東京理科大學 數學體驗館 2027 年 8 月行事曆</span><small>8/7（六）接近 8 月中旬大學一齊休業期間，出發前務必確認當日正常開館（10:00～16:00）。</small></div></label>
+        <label class="check"><input type="checkbox" data-task="main_hotel"><div><span>搶訂後段住宿（上高地／宇奈月／輕井澤）</span><small>8 月為日本避暑最高峰，決定方案後開放訂房即立即卡位。</small></div></label>
+        <label class="check"><input type="checkbox" data-task="toyama_rooms"><div><span>訂富山飯店兩間雙床房（3 晚或 4 晚）</span><small>建議選可免費取消方案，保留彈性。</small></div></label>
+        <label class="check"><input type="checkbox" data-task="outbound"><div><span>訂 8/2 大宮 → 富山北陸新幹線指定席</span><small>乘車日前 1 個月於 JR えきねっと預訂四人連號座位。</small></div></label>
+        <label class="check"><input type="checkbox" data-task="mid_transport"><div><span>預約中段交通（高山巴士／峽谷小火車／新幹線）</span><small>上高地預約富山→高山巴士；宇奈月確認小火車預約；輕井澤訂分段新幹線。</small></div></label>
+        <label class="check"><input type="checkbox" data-task="return_train"><div><span>訂 8/7 回程長途車票（特急あずさ 或 北陸新幹線）</span><small>全車指定席路段請於乘車日前 1 個月準時劃位。</small></div></label>
+        <label class="check"><input type="checkbox" data-task="luggage"><div><span>確認行李策略（去上高地須提前一晚宅配）</span><small>去上高地由富山飯店寄黑貓至池袋；改走宇奈月或輕井澤則可直接隨身帶上電車。</small></div></label>
+        <label class="check"><input type="checkbox" data-task="museums"><div><span>確認金澤國立工藝館與富山兩館 8 月展期</span><small>確認特展與臨時休館日（尤其週一、週三常見休館）。</small></div></label>
+        <label class="check"><input type="checkbox" data-task="rain_gear"><div><span>準備折疊傘、輕便雨衣與山區薄外套</span><small>山區清晨 12～15°C 溫差大，雨天備案已內建於每日卡片中。</small></div></label>
+      </div>
+
+      <div class="links">
+        <a href="https://www.tus.ac.jp/mse/taikenkan/" target="_blank" rel="noopener">東京理科大學 數學體驗館 ↗</a>
+        <a href="https://www.eki-net.com/" target="_blank" rel="noopener">JR えきねっと訂票 ↗</a>
+        <a href="https://www.kamikochi.or.jp/" target="_blank" rel="noopener">上高地官方網站 ↗</a>
+        <a href="https://www.nouhibus.co.jp/" target="_blank" rel="noopener">濃飛巴士 ↗</a>
+        <a href="https://www.kurotetu.co.jp/" target="_blank" rel="noopener">黑部峽谷鐵道 ↗</a>
+        <a href="https://www.momat.go.jp/craft-museum/" target="_blank" rel="noopener">金澤國立工藝館 ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="layout">
+      <div>
+        <b>富山 × 金澤 × 上高地／替代案｜2027 四人家庭慢旅行完整版（v5）</b>
+        <div>含四套完整 6 天行程、每日雨天備案、互動式全區路線圖與東京理科大學數學體驗館規劃</div>
+      </div>
+      <div>車次、巴士時刻、開館日與票價均請依 2027 年各單位官方公告為準。</div>
+    </div>
+  </footer>
+
+  <script>
+    const commonDays = [
+      {
+        id: 'day1', num: '02', date: 'Day 1 · 8/2（一）· 東京 → 富山',
+        title: '抵達富山，玻璃藝術與慢午餐',
+        desc: '第一天不塞行程，搭完新幹線後舒服看一間室內美術館。',
+        pill: '住宿：富山（第 1 晚）', theme: '', ico: '🎨', short: '玻璃美術館、慢午餐',
+        events: [
+          { when: '08:30～11:45', title: '池袋 → 大宮 → 富山（北陸新幹線）', desc: '四人預訂同一車廂普通車指定席，悠閒吃早餐。' },
+          { when: '11:45～13:15', title: '飯店寄放行李、富山站周邊午餐', desc: '先吃飽休息，避開盛夏正午高溫。' },
+          { when: '13:15～15:15', title: '主景點：富山市玻璃美術館（TOYAMAキラリ）', desc: '搭路面電車約 12～15 分直達，欣賞隈研吾木質建築與玻璃常設展。', major: true },
+          { when: '15:15～19:30', title: '咖啡休息 → 辦理入住與晚餐', desc: '搭路面電車回富山站周邊享用富山灣壽司或白蝦料理。' }
+        ],
+        tipTitle: '🎨 第 1 天步調',
+        tip: '路面電車班次密集、全室內冷氣舒適，最適合剛抵達北陸的暖身日。',
+        rain: '玻璃美術館本身即為全室內行程；若傍晚雨勢過大，可直接逛富山站共構商場「MAROOT」與「とやマルシェ」用餐採買，全程免撐傘。',
+        links: [{ label: '玻璃美術館 ↗', url: 'https://www.google.com/maps/search/?api=1&query=富山市ガラス美術館' }]
+      },
+      {
+        id: 'day2', num: '03', date: 'Day 2 · 8/3（二）· 金澤一日遊',
+        title: '兼六園 × 國立工藝館（相鄰合併）＋ 長町老街',
+        desc: '上午趁涼先走庭園，接著步行進旁邊工藝館吹冷氣。',
+        pill: '住宿：富山（第 2 晚）', theme: '', ico: '🏯', short: '兼六園＋工藝館、長町',
+        events: [
+          { when: '08:30～09:45', title: '富山 → 金澤（愛之風富山鐵道約 1 小時）', desc: '抵金澤站後，四人共乘計程車直達兼六園一帶，省時省力。' },
+          { when: '09:45～12:30', title: '主景點合併：兼六園 → 國立工藝館', badge: '相鄰步行順遊', desc: '先逛日本三大名園兼六園，接著步行幾分鐘進國立工藝館欣賞陶瓷、金工與漆藝。', major: true },
+          { when: '12:30～14:15', title: '香林坊或文化區冷氣餐廳午餐與午休', desc: '保留充裕時間避暑休息。' },
+          { when: '14:15～16:30', title: '長町武家屋敷跡散步 → 搭車返富山', desc: '短程計程車走訪土牆石板老街，喝杯茶後返回富山。', major: true }
+        ],
+        tipTitle: '🏺 合併順遊優勢',
+        tip: '兼六園與國立工藝館緊鄰，合併在上午連續走訪可省去二次叫車與折返。',
+        rain: '取消戶外兼六園與長町老街，改走「全室內藝術動線」：國立工藝館 ＋ 金澤 21 世紀美術館（兩館相鄰），午餐至有遮雨棚的近江町市場吃海鮮，下午逛金澤站百番街。',
+        links: [
+          { label: '兼六園 ↗', url: 'https://www.google.com/maps/search/?api=1&query=兼六園' },
+          { label: '國立工藝館 ↗', url: 'https://www.google.com/maps/search/?api=1&query=国立工芸館+金沢' }
+        ]
+      },
+      {
+        id: 'day3', num: '04', date: 'Day 3 · 8/4（三）· 高岡／富山灣',
+        title: '雨晴海岸 × 金屋町傳統工藝街',
+        desc: '上午看海、中午高岡用餐、下午逛千本格子窗金工老街。',
+        pill: '住宿：富山（第 3 晚）', theme: '', ico: '🌊', short: '雨晴海岸、金屋町',
+        events: [
+          { when: '09:00～12:00', title: '富山 → 高岡 → 雨晴海岸與道之驛', desc: '搭普通列車轉 JR 冰見線看富山灣海景與女岩。' },
+          { when: '12:00～13:30', title: '高岡站周邊午餐', desc: '慢慢用餐休息，不趕車。' },
+          { when: '13:30～16:30', title: '主景點：金屋町傳統鑄物街區 → 返回富山', desc: '短程計程車逛傳統鑄物工藝街與石板路，下午回富山。', major: true }
+        ],
+        tipTitle: '🌊 天氣彈性與行李提醒',
+        tip: '若隔天進上高地（版本一），今晚請富山飯店協助將大行李箱宅配至 8/7 池袋飯店；若選宇奈月或輕井澤，行李可直接帶上電車免宅配。',
+        rain: '雨天海面起霧看不到山景，直接取消雨晴海岸；改搭路面電車逛「高岡市美術館 ＋ 藤子・F・不二雄故鄉畫廊」，或留在富山市區走訪「岩瀨老街」室內玻璃工房與清酒見學。',
+        links: [
+          { label: '雨晴海岸 ↗', url: 'https://www.google.com/maps/search/?api=1&query=雨晴海岸' },
+          { label: '金屋町 ↗', url: 'https://www.google.com/maps/search/?api=1&query=金屋町+高岡' }
+        ]
+      }
+    ];
+
+    const plans = {
+      plan1: {
+        kicker: 'PLAN 01 · 3 NIGHTS TOYAMA + 2 NIGHTS KAMIKOCHI',
+        heading: '版本一：富山 3 晚 ＋ 上高地 2 晚（完整 6 天與雨天備案）',
+        notice: '🌿 <b>版本一亮點：</b>8 月盛夏在海拔 1,500 公尺的<b>上高地連住 2 晚</b>，第 5 天完全不用換飯店、不用拉車，可以把「大正池→河童橋」與「明神池」拆成上下午輕鬆走。提醒：8/4 晚上先在富山將大行李宅配往池袋。',
+        days: [
+          ...commonDays,
+          {
+            id: 'day4', num: '05', date: 'Day 4 · 8/5（四）· 富山水岸 → 上高地',
+            title: '環水公園與縣美術館，午後進上高地泡湯',
+            desc: '上午合併順遊水岸與美術館，中午出發經高山／平湯上山。',
+            pill: '住宿：上高地（第 1 晚）', theme: 'alpine', ico: '⛰️', short: '環水公園、午後上山',
+            events: [
+              { when: '09:00～11:00', title: '富岩運河環水公園 × 富山縣美術館', badge: '緊鄰同一區', desc: '水岸拍天門橋 30 分鐘，隨即走進旁邊的富山縣美術館吹冷氣看展。', major: true },
+              { when: '11:15～12:00', title: '回富山站取隨身過夜包、買火車便當', desc: '大行李已於昨晚宅配，四人輕裝出發。' },
+              { when: '12:00～16:30', title: '富山 → 高山 → 平湯溫泉 → 上高地', desc: '高速巴士（約 2h20m）轉路線巴士與接駁巴士，含轉乘緩衝約 4～4.5 小時。', major: true },
+              { when: '16:30～20:30', title: '入住上高地溫泉山莊、泡湯與晚餐', desc: '傍晚河童橋散步，享受海拔 1,500 公尺的清涼晚風。' }
+            ],
+            tipTitle: '⛰️ 連住兩晚的輕鬆感',
+            tip: '今天傍晚抵達後不用急著趕步道，先泡湯吃飯、適應山區溫差。',
+            rain: '上午直接略過環水公園戶外水岸，全程待在「富山縣美術館」室內看展吹冷氣；傍晚抵達上高地後直接入住泡湯、在旅館大廳休息。',
+            links: [
+              { label: '富山縣美術館 ↗', url: 'https://www.google.com/maps/search/?api=1&query=富山県美術館' },
+              { label: '河童橋 ↗', url: 'https://www.google.com/maps/search/?api=1&query=上高地+河童橋' }
+            ]
+          },
+          {
+            id: 'day5', num: '06', date: 'Day 5 · 8/6（五）· 上高地整日慢遊',
+            title: '上午大正池到河童橋，下午明神池林間散步',
+            desc: '全天無長途拉車、無換飯店壓力的天然冷氣房。',
+            pill: '住宿：上高地（第 2 晚）', theme: 'alpine', ico: '🌲', short: '大正池、河童橋、明神池',
+            events: [
+              { when: '08:30～11:30', title: '大正池 → 田代池 → 河童橋平緩步道', desc: '搭園內巴士至大正池下車往回走（約 3.5 公里，平緩木棧道、沿途有洗手間）。', major: true },
+              { when: '11:30～13:30', title: '河童橋周邊午餐與回房午休', desc: '連住兩晚的優勢：中午可回房間小憩避開正午日曬。' },
+              { when: '13:30～16:30', title: '午後選配：梓川左岸林道 → 明神橋與明神池', desc: '單程約 3 公里（約 50～60 分），也可依家人體力留在河童橋畔喝咖啡放空。', major: true },
+              { when: '16:30～20:30', title: '二度泡湯放鬆、山莊晚餐與觀星', desc: '天氣晴朗時夜晚走出旅館就能仰望滿天星空。' }
+            ],
+            tipTitle: '🌲 雙步道分開走',
+            tip: '平緩好走不累人，記得攜帶輕薄防風外套應對山谷早晚溫差。',
+            rain: '小雨可穿輕便雨衣走大正池至河童橋（木棧道好走且煙雨朦朧很美）；若遇大雨則改訪「上高地遊客中心」（自然生態展）、河童橋畔「五千尺飯店 Lounge」喝咖啡吃起司蛋糕，回旅館泡湯看書。',
+            links: [
+              { label: '大正池 ↗', url: 'https://www.google.com/maps/search/?api=1&query=大正池+上高地' },
+              { label: '明神池 ↗', url: 'https://www.google.com/maps/search/?api=1&query=明神池+上高地' }
+            ]
+          },
+          {
+            id: 'day6', num: '07', date: 'Day 6 · 8/7（六）· 上高地 → 松本 → 池袋',
+            title: '清晨河童橋散步，午後經松本返回東京池袋',
+            desc: '不匆忙收拾，享用早餐後從容下山搭特急返京。',
+            pill: '當晚：東京池袋', theme: 'alpine', ico: '🚄', short: '清晨散步、經松本返京',
+            events: [
+              { when: '07:30～09:30', title: '清晨無遊客時光：河童橋與岳澤濕原散步', desc: '欣賞晨霧與清澈梓川水色。', major: true },
+              { when: '09:30～11:30', title: '退房、早午餐與伴手禮採買', desc: '採買信州蘋果派、山葵點心。' },
+              { when: '11:30～13:30', title: '上高地 → 新島島 → 松本車站', desc: 'Alpico 巴士（65m）轉松本電鐵（30m），全程約 1 小時 45 分。' },
+              { when: '14:00～17:30', title: '松本 → 新宿（JR 特急あずさ）→ 池袋', desc: '特急全車指定席約 2h40m 抵新宿，轉山手線 8 分鐘達池袋。', major: true }
+            ],
+            tipTitle: '📐 數學體驗館銜接建議',
+            tip: '此方案返抵東京多為 16:30～17:30，超過週六 16:00 閉館時間，建議將「東京理科大學 數學體驗館」改排在東京後續的週三～週六。',
+            rain: '若上高地早晨大雨，可提早 1～2 小時下山至松本市區，參觀全室內的「松本市美術館」（草間彌生常設展）或在松本車站商場用餐後再搭特急回東京。',
+            links: [{ label: '松本市美術館 ↗', url: 'https://www.google.com/maps/search/?api=1&query=松本市美術館' }]
+          }
+        ],
+        budget: {
+          title: '版本一 四人旅費預算試算（富山 3 晚 ＋ 上高地 2 晚）',
+          label: '版本一（富山 3 晚 ＋ 上高地 2 晚，共 6 天 5 夜）預估總費用',
+          total: '¥370,000～510,000',
+          target: '¥415,000～455,000',
+          sub: '含東京往返長途交通、富山雙床房、上高地溫泉住宿、大行李宅配及 6 天餐食。',
+          foot: '約 ¥370,000～510,000',
+          rows: [
+            ['去程新幹線（池袋／大宮 → 富山）', '北陸新幹線普通車指定席（四人單程）', '¥52,000～56,000'],
+            ['富山住宿 3 晚（8/2～8/4）', '兩間雙床房（Twin）× 3 晚', '¥72,000～138,000'],
+            ['上高地溫泉住宿 2 晚（8/5～8/6）', '四人住宿 × 2 晚（依餐食方案浮動）', '¥80,000～120,000'],
+            ['富山 → 上高地 → 松本 → 池袋交通', '高山／平湯路線①（¥26,400～29,200）＋下山返京（¥41,200～45,200）', '¥67,600～74,400'],
+            ['地方鐵道、計程車與園內巴士', '金澤、高岡、路面電車與上高地園內接駁', '¥24,000～32,000'],
+            ['美術館、工藝館、兼六園門票', '各館展覽與庭園門票（數學體驗館免費）', '¥5,000～14,000'],
+            ['四人 6 天餐費與咖啡休息', '不含溫泉住宿內已含之早晚餐', '¥58,000～88,000'],
+            ['大行李宅配（富山 → 池袋）與雜支', '2～3 件大行李箱宅配 ＋ 備用金', '¥11,000～20,000']
+          ]
+        }
+      },
+
+      plan2: {
+        kicker: 'PLAN 02 · 4 NIGHTS TOYAMA + 1 NIGHT KAMIKOCHI',
+        heading: '版本二：富山 4 晚 ＋ 上高地 1 晚（完整 6 天與雨天備案）',
+        notice: '💡 <b>版本二亮點：</b>前四天完全不換飯店（富山連住 4 晚），第 4 天多留一整天慢遊富山市區與岩瀨老街；第 5 天上午進上高地住 1 晚。提醒：8/5 晚上在富山辦理大行李宅配往池袋。',
+        days: [
+          ...commonDays,
+          {
+            id: 'day4', num: '05', date: 'Day 4 · 8/5（四）· 富山市區慢遊',
+            title: '環水公園 × 富山縣美術館 ＋ 岩瀨老街',
+            desc: '連住不收行李，水岸、美術館與北前船古街一次從容享受。',
+            pill: '住宿：富山（第 4 晚）', theme: '', ico: '🌿', short: '環水公園、岩瀨老街',
+            events: [
+              { when: '09:30～12:00', title: '富岩運河環水公園 × 富山縣美術館', badge: '緊鄰同一區', desc: '水岸散步拍天門橋，轉熱後進縣美術館看展與頂樓觀景。', major: true },
+              { when: '12:00～14:00', title: '運河景觀餐廳或富山站午餐', desc: '慢慢用餐吹冷氣休息。' },
+              { when: '14:00～17:00', title: '岩瀨老街散步（或回飯店午休）', desc: '搭富山港線路面電車逛北前船迴船問屋老街、玻璃工房與清酒坊。', major: true },
+              { when: '19:00～20:00', title: '飯店櫃檯辦理大行李宅配至池袋', desc: '準備隔天輕裝背過夜包上山。' }
+            ],
+            tipTitle: '🌿 城市餘裕日',
+            tip: '不趕行程，適合偏好美術館、老街與市區美食的家庭。',
+            rain: '上午全時段待在「富山縣美術館」，下午逛富山站「MAROOT」或「池田屋安兵衛商店」（室內體驗傳統漢方製藥），完全不受雨勢影響。',
+            links: [{ label: '岩瀨老街 ↗', url: 'https://www.google.com/maps/search/?api=1&query=岩瀬+富山' }]
+          },
+          {
+            id: 'day5', num: '06', date: 'Day 5 · 8/6（五）· 富山 → 上高地',
+            title: '上午進北阿爾卑斯山谷，下午大正池散步與泡湯',
+            desc: '上午出發，午後走完最經典的大正池至河童橋平緩步道。',
+            pill: '住宿：上高地（第 5 晚）', theme: 'alpine', ico: '⛰️', short: '進上高地、大正池步道',
+            events: [
+              { when: '08:30～13:00', title: '富山 → 高山 → 平湯溫泉 → 上高地', desc: '四人背隨身過夜包輕裝出發，含轉乘約 4～4.5 小時抵達。' },
+              { when: '13:00～14:15', title: '飯店寄放隨身包、河童橋周邊午餐', desc: '感受海拔 1,500 公尺天然涼風。' },
+              { when: '14:15～16:30', title: '主景點：大正池 → 田代池 → 河童橋', desc: '搭園內巴士至大正池下車往回走（約 3.5 公里，平緩好走）。', major: true },
+              { when: '16:30～20:30', title: '入住上高地溫泉住宿、泡湯與晚餐', desc: '傍晚遊客散去後享受靜謐山谷。', major: true }
+            ],
+            tipTitle: '⛰️ 一晚精華玩法',
+            tip: '下午走完大正池段，隔天清晨再看晨霧河童橋，時間剛剛好。',
+            rain: '若下午遇大雨，取消大正池步行，改在「上高地遊客中心」參觀生態展覽、河童橋畔咖啡館喝茶，提早進溫泉旅館泡湯休息。',
+            links: [{ label: '上高地河童橋 ↗', url: 'https://www.google.com/maps/search/?api=1&query=上高地+河童橋' }]
+          },
+          {
+            id: 'day6', num: '07', date: 'Day 6 · 8/7（六）· 上高地 → 松本 → 池袋',
+            title: '清晨薄霧散步，午後經松本返回東京池袋',
+            desc: '享受住在上高地獨有的無遊客晨間時光，午餐後從容返京。',
+            pill: '當晚：東京池袋', theme: 'alpine', ico: '🚄', short: '清晨散步、經松本返京',
+            events: [
+              { when: '07:00～09:30', title: '清晨河童橋散步（可視體力往明神池走一段）', desc: '晨霧與穗高連峰倒影最美。', major: true },
+              { when: '09:30～11:30', title: '退房、早午餐與伴手禮', desc: '整理隨身包、準備下山。' },
+              { when: '11:30～13:30', title: '上高地 → 新島島 → 松本車站', desc: '接駁巴士＋松本電鐵約 1 小時 45 分。' },
+              { when: '14:00～17:30', title: '松本 → 新宿（JR 特急あずさ）→ 池袋', desc: '提前 1 個月預訂四人連號指定席。', major: true }
+            ],
+            tipTitle: '📐 數學體驗館銜接建議',
+            tip: '返抵東京時間較晚，建議將「東京理科大學 數學體驗館」改排在東京後續的週三～週六。',
+            rain: '若早晨大雨，直接搭早班車下山至松本，參觀室內「松本市美術館」並在車站吃信州蕎麥麵後搭特急返京。',
+            links: [{ label: '松本車站 ↗', url: 'https://www.google.com/maps/search/?api=1&query=松本駅' }]
+          }
+        ],
+        budget: {
+          title: '版本二 四人旅費預算試算（富山 4 晚 ＋ 上高地 1 晚）',
+          label: '版本二（富山 4 晚 ＋ 上高地 1 晚，共 6 天 5 夜）預估總費用',
+          total: '¥355,000～495,000',
+          target: '¥400,000～440,000',
+          sub: '多一晚富山商務雙床房、少一晚山區住宿，整體餐食與預算彈性較大。',
+          foot: '約 ¥355,000～495,000',
+          rows: [
+            ['去程新幹線（池袋／大宮 → 富山）', '北陸新幹線普通車指定席（四人單程）', '¥52,000～56,000'],
+            ['富山住宿 4 晚（8/2～8/5）', '兩間雙床房（Twin）× 4 晚', '¥96,000～184,000'],
+            ['上高地溫泉住宿 1 晚（8/6）', '四人住宿 × 1 晚（依餐食方案浮動）', '¥40,000～60,000'],
+            ['富山 → 上高地 → 松本 → 池袋交通', '高山／平湯路線①＋下山返京特急あずさ', '¥67,600～74,400'],
+            ['地方鐵道、計程車與路面電車', '金澤、高岡、岩瀨老街與短程計程車', '¥23,000～31,000'],
+            ['美術館、工藝館、兼六園門票', '各館展覽與庭園門票（數學體驗館免費）', '¥5,000～14,000'],
+            ['四人 6 天餐費與咖啡休息', '不含溫泉住宿內已含之早晚餐', '¥60,000～92,000'],
+            ['大行李宅配（富山 → 池袋）與雜支', '2～3 件大行李箱宅配 ＋ 備用金', '¥11,000～20,000']
+          ]
+        }
+      },
+
+      alta: {
+        kicker: 'ALTERNATIVE A · UNAZUKI ONSEN & KUROBE GORGE (2 NIGHTS)',
+        heading: '替代 A：宇奈月溫泉 ＋ 黑部峽谷小火車（完整 6 天與雨天備案）',
+        notice: '🚃 <b>替代 A 亮點：</b>完全免搭長途山路巴士、大行李箱可直接帶上電車免宅配！同樣享有清涼溪谷與溫泉住宿，且 8/7（六）早班新幹線返京後，<b>下午可直接順遊「東京理科大學 數學體驗館」</b>。',
+        days: [
+          ...commonDays,
+          {
+            id: 'day4', num: '05', date: 'Day 4 · 8/5（四）· 富山 → 宇奈月溫泉',
+            title: '環水公園與縣美術館，午後電車直達宇奈月溫泉',
+            desc: '免轉車直達黑部峽谷入口溫泉鄉，傍晚賞紅色鐵橋與泡湯。',
+            pill: '住宿：宇奈月溫泉（第 1 晚）', theme: 'alta', ico: '♨️', short: '電鐵直達宇奈月溫泉',
+            events: [
+              { when: '09:00～11:00', title: '富岩運河環水公園 × 富山縣美術館', badge: '緊鄰同一區', desc: '水岸散步與室內看展，行李先寄放富山飯店。', major: true },
+              { when: '12:30～14:30', title: '電鐵富山 → 宇奈月溫泉（富山地方鐵道直達）', desc: '免轉車約 1h50m～2h（¥2,160/人）；也可搭新幹線 12 分至黑部宇奈月溫泉轉地鐵 25 分。', major: true },
+              { when: '15:00～20:30', title: '入住溫泉旅館、漫步新山彥橋、泡湯與晚餐', desc: '溫泉街平緩好走，可看紅色鐵橋與小火車通過峽谷。' }
+            ],
+            tipTitle: '🚃 免宅配行李優勢',
+            tip: '全程鐵道銜接，大行李箱直接帶上車即可，省去整理過夜包與宅配費用。',
+            rain: '上午全待在「富山縣美術館」；午後若雨勢大，改搭「北陸新幹線（12分）轉地鐵（25分）」縮短移動時間，抵達後直接入住溫泉旅館泡湯休息。',
+            links: [{ label: '宇奈月溫泉 ↗', url: 'https://www.google.com/maps/search/?api=1&query=宇奈月温泉' }]
+          },
+          {
+            id: 'day5', num: '06', date: 'Day 5 · 8/6（五）· 黑部峽谷小火車整日',
+            title: '黑部峽谷小火車深入溪谷，午後溫泉街與足湯',
+            desc: '搭小火車賞翡翠色溪水與峽谷峭壁，輕鬆不耗腿力。',
+            pill: '住宿：宇奈月溫泉（第 2 晚）', theme: 'alta', ico: '🚂', short: '黑部峽谷小火車',
+            events: [
+              { when: '08:30～13:00', title: '主景點：黑部峽谷鐵道小火車（宇奈月 ⇔ 欅平／鐘釣）', desc: '單程約 1h20m，來回大人約 ¥4,960（實際開通區間請依 2027 年官網公告）。', major: true },
+              { when: '13:30～16:30', title: '溫泉街午餐、免費足湯與咖啡休息', desc: '悠閒散步溫泉街、品嚐黑部名水甜點。' },
+              { when: '17:00～20:30', title: '旅館二度泡湯與會席晚餐', desc: '享受「日本透明度最高美肌之湯」宇奈月溫泉。' }
+            ],
+            tipTitle: '🚂 選車廂秘訣',
+            tip: '一般普通車廂為開放式無窗，視野極佳但風較涼，建議帶薄外套。',
+            rain: '小雨／中雨小火車照常行駛，只要單程加價 ¥600 改搭「有窗戶的 Relax 車廂」完全不淋雨；若遇大雨停駛，改訪溫泉區內全室內的「塞萊涅美術館（Selene Museum of Art）」與「黑部川電氣紀念館」。',
+            links: [
+              { label: '黑部峽谷鐵道 ↗', url: 'https://www.google.com/maps/search/?api=1&query=黒部峡谷鉄道+宇奈月駅' },
+              { label: '塞萊涅美術館 ↗', url: 'https://www.google.com/maps/search/?api=1&query=黒部市美術館+セレネ美術館' }
+            ]
+          },
+          {
+            id: 'day6', num: '07', date: 'Day 6 · 8/7（六）· 宇奈月 → 池袋 → 飯田橋',
+            title: '早班新幹線返抵東京，下午參觀數學體驗館',
+            desc: '不走回頭路直上北陸新幹線，下午順利銜接週六開館時段！',
+            pill: '可銜接數學體驗館', theme: 'alta', ico: '📐', short: '返京＋數學體驗館',
+            events: [
+              { when: '08:30～09:10', title: '宇奈月溫泉 → 新黑部／黑部宇奈月溫泉站', desc: '搭富山地方鐵道約 25 分即達新幹線車站。' },
+              { when: '09:30～12:00', title: '黑部宇奈月溫泉 → 大宮／東京（北陸新幹線）→ 池袋', desc: '新幹線約 2h15m～2h30m，抵池袋飯店寄放行李並快速午餐。' },
+              { when: '13:30～15:50', title: '主景點：東京理科大學 數學體驗館（飯田橋）', badge: '免費免預約', desc: '從池袋搭地鐵有樂町線 10 分鐘直達飯田橋！週六開館至 16:00（15:50 開始引導離場）。', major: true, tus: true },
+              { when: '16:00～18:30', title: '神樂坂老街散步與晚餐', desc: '順遊充滿法式與日式風情的神樂坂，再回池袋休息。' }
+            ],
+            tipTitle: '📐 週六時間提醒',
+            tip: '務必於 09:30 前搭上新幹線，才能確保下午 13:30 前抵達飯田橋充裕體驗教具。',
+            rain: '數學體驗館為「全室內行程」完全不受雨勢影響；參觀結束後若下雨，可直接搭地鐵回池袋東口／西口地下連通百貨商場用餐逛街。',
+            links: [{ label: '數學體驗館地圖 ↗', url: 'https://www.google.com/maps/search/?api=1&query=東京理科大学+数学体験館' }]
+          }
+        ],
+        budget: {
+          title: '替代 A 四人旅費預算試算（富山 3 晚 ＋ 宇奈月溫泉 2 晚）',
+          label: '替代 A（宇奈月溫泉＋黑部峽谷 2 晚，共 6 天 5 夜）預估總費用',
+          total: '¥365,000～505,000',
+          target: '¥405,000～450,000',
+          sub: '免長途山路巴士與大行李宅配，整體交通更輕鬆且預算與上高地相當。',
+          foot: '約 ¥365,000～505,000',
+          rows: [
+            ['去程新幹線（池袋／大宮 → 富山）', '北陸新幹線普通車指定席（四人單程）', '¥52,000～56,000'],
+            ['富山住宿 3 晚（8/2～8/4）', '兩間雙床房（Twin）× 3 晚', '¥72,000～138,000'],
+            ['宇奈月溫泉住宿 2 晚（8/5～8/6）', '四人住宿 × 2 晚（溫泉旅館一泊二食浮動）', '¥80,000～130,000'],
+            ['峽谷交通（富山地鐵＋黑部峽谷小火車）', '地鐵來回（¥17,280）＋小火車來回（¥19,840，有窗車廂另計）', '¥37,120～46,720'],
+            ['回程新幹線（黑部宇奈月溫泉 → 池袋）', '北陸新幹線普通車指定席（四人單程）', '¥52,000～60,000'],
+            ['地方交通、門票與 6 天餐飲雜支', '含金澤、高岡、東京地鐵（數學體驗館免費）', '¥72,000～110,000']
+          ]
+        }
+      },
+
+      altb: {
+        kicker: 'ALTERNATIVE B · NAGANO ZENKOJI & KARUIZAWA (2 NIGHTS)',
+        heading: '替代 B：長野善光寺 ＋ 輕井澤避暑慢旅（完整 6 天與雨天備案）',
+        notice: '🚄 <b>替代 B 亮點：</b><b>全程北陸新幹線直達</b>、大行李箱免宅配！輕井澤海拔 1,000 公尺清涼避暑、雨天備案極強，且 8/7（六）中午前即可返抵東京，<b>銜接「東京理科大學 數學體驗館」時間最寬裕</b>。',
+        days: [
+          ...commonDays,
+          {
+            id: 'day4', num: '05', date: 'Day 4 · 8/5（四）· 富山 → 長野 → 輕井澤',
+            title: '新幹線順遊長野善光寺，午後抵達輕井澤高原',
+            desc: '行李寄放長野站輕鬆參拜千年古剎，30 分鐘新幹線即達輕井澤。',
+            pill: '住宿：輕井澤（第 1 晚）', theme: 'altb', ico: '⛩️', short: '善光寺、新幹線抵輕井澤',
+            events: [
+              { when: '09:00～10:00', title: '富山 → 長野（北陸新幹線約 50～60 分）', desc: '抵達長野站後，將大行李寄放車站置物櫃。' },
+              { when: '10:30～14:00', title: '主景點：長野善光寺參拜與表參道午餐', desc: '參拜國寶本堂、逛表參道吃信州蕎麥麵與蘋果派。', major: true },
+              { when: '14:30～15:05', title: '長野 → 輕井澤（北陸新幹線約 22～35 分）', desc: '快速平穩抵達海拔 1,000 公尺的高原避暑勝地。', major: true },
+              { when: '15:30～20:00', title: '入住輕井澤飯店、森林散步與晚餐', desc: '感受比東京涼爽許多的傍晚微風。' }
+            ],
+            tipTitle: '🚄 全程新幹線省力',
+            tip: '免轉巴士、免寄大行李，長輩或一家四口移動最輕鬆。',
+            rain: '善光寺若遇大雨，直接改訪緊鄰善光寺東側的「長野縣立美術館（含東山魁夷館）」，全室內吹冷氣賞畫；抵達輕井澤後直接入住飯店休息或逛車站旁遮雨連廊。',
+            links: [
+              { label: '長野善光寺 ↗', url: 'https://www.google.com/maps/search/?api=1&query=善光寺+長野' },
+              { label: '長野縣立美術館 ↗', url: 'https://www.google.com/maps/search/?api=1&query=長野県立美術館' }
+            ]
+          },
+          {
+            id: 'day5', num: '06', date: 'Day 5 · 8/6（五）· 輕井澤森林慢旅整日',
+            title: '雲場池、舊輕井澤銀座通與星野榆樹街小鎮',
+            desc: '森林步道、人氣咖啡館、高原教會與溫泉一次享受。',
+            pill: '住宿：輕井澤（第 2 晚）', theme: 'altb', ico: '🌲', short: '雲場池、舊輕井澤、星野',
+            events: [
+              { when: '09:00～12:00', title: '主景點：雲場池 → 舊輕井澤銀座通', desc: '四人共乘計程車或搭公車散步湖畔與老街麵包咖啡館。', major: true },
+              { when: '12:00～14:00', title: '森林景觀餐廳午餐與午休', desc: '慢慢享用餐點與避暑。' },
+              { when: '14:00～17:30', title: '中輕井澤：榆樹街小鎮、輕井澤高原教會、石之教堂', desc: '沿著清涼溪流木棧道逛特色小店與咖啡館。', major: true },
+              { when: '18:00～20:30', title: '星野「蜻蜓之湯」泡湯與晚餐', desc: '泡完溫泉再搭計程車回飯店休息。' }
+            ],
+            tipTitle: '🌲 四人叫車最划算',
+            tip: '輕井澤各區之間四人分攤計程車費非常划算，比等公車省下大量時間。',
+            rain: '輕井澤雨天極好逛：上午逛「輕井澤王子購物廣場（有完整遮雨連廊）」，下午搭計程車參觀全室內的「輕井澤千住博美術館」，傍晚至「星野蜻蜓之湯」泡溫泉吃飯。',
+            links: [
+              { label: '雲場池 ↗', url: 'https://www.google.com/maps/search/?api=1&query=雲場池' },
+              { label: '千住博美術館 ↗', url: 'https://www.google.com/maps/search/?api=1&query=軽井沢千住博美術館' }
+            ]
+          },
+          {
+            id: 'day6', num: '07', date: 'Day 6 · 8/7（六）· 輕井澤 → 池袋 → 飯田橋',
+            title: '從容新幹線返東京，午後完整體驗數學體驗館',
+            desc: '四方案中返京最快、銜接週六數學體驗館最充裕！',
+            pill: '最推薦銜接體驗館', theme: 'altb', ico: '📐', short: '新幹線返京＋數學體驗館',
+            events: [
+              { when: '09:30～10:45', title: '輕井澤 → 大宮／東京（北陸新幹線約 1 小時）→ 池袋', desc: '不用趕大早，悠閒吃完早餐出發，11:30 前即抵池袋飯店。' },
+              { when: '11:30～12:45', title: '飯店寄放行李、池袋周邊午餐', desc: '從容用餐後搭地鐵有樂町線 10 分鐘直達飯田橋。' },
+              { when: '13:00～15:50', title: '主景點：東京理科大學 數學體驗館（飯田橋）', badge: '時間最充裕', desc: '近 3 小時完整動手體驗幾何與數學教具（免費免預約，16:00 閉館）。', major: true, tus: true },
+              { when: '16:00～18:30', title: '神樂坂散步吃甜點與晚餐', desc: '為六天五夜北陸避暑之旅畫下完美句點。' }
+            ],
+            tipTitle: '📐 完美收尾動線',
+            tip: '新幹線車程短、準點率高，完全不用擔心趕不上 16:00 閉館。',
+            rain: '數學體驗館為「全室內行程」不受影響；午晚餐可直接利用池袋車站地下連通商場，全程免淋雨。',
+            links: [{ label: '數學體驗館地圖 ↗', url: 'https://www.google.com/maps/search/?api=1&query=東京理科大学+数学体験館' }]
+          }
+        ],
+        budget: {
+          title: '替代 B 四人旅費預算試算（富山 3 晚 ＋ 輕井澤 2 晚）',
+          label: '替代 B（長野善光寺＋輕井澤 2 晚，共 6 天 5 夜）預估總費用',
+          total: '¥390,000～545,000',
+          target: '¥435,000～485,000',
+          sub: '全程北陸新幹線直達最省力；因 8 月為輕井澤避暑最高峰，住宿比重略高。',
+          foot: '約 ¥390,000～545,000',
+          rows: [
+            ['去程新幹線（池袋／大宮 → 富山）', '北陸新幹線普通車指定席（四人單程）', '¥52,000～56,000'],
+            ['富山住宿 3 晚（8/2～8/4）', '兩間雙床房（Twin）× 3 晚', '¥72,000～138,000'],
+            ['輕井澤住宿 2 晚（8/5～8/6）', '8 月避暑旺季房價（兩間雙床房或四人房）', '¥90,000～160,000'],
+            ['回程分段新幹線（富山 → 長野 → 輕井澤 → 池袋）', '北陸新幹線分段指定席（四人）', '¥64,000～82,000'],
+            ['地方交通、計程車與長野置物櫃', '含金澤、高岡、輕井澤區內計程車與東京地鐵', '¥26,000～36,000'],
+            ['美術館門票與 6 天餐飲雜支', '各館門票（數學體驗館免費）＋ 6 天餐食', '¥86,000～115,000']
+          ]
+        }
+      }
+    };
+
+    function renderPlan(planKey) {
+      const p = plans[planKey];
+      document.getElementById('plan-kicker').textContent = p.kicker;
+      document.getElementById('plan-heading').textContent = p.heading;
+      document.getElementById('plan-notice').innerHTML = `<span aria-hidden="true">🧭</span><div>${p.notice}</div>`;
+
+      // Summary Tiles
+      const tilesHtml = p.days.map((d, idx) => {
+        const cls = d.theme ? `${d.theme}-tile` : '';
+        return `<a class="daytile ${cls}" href="#card-${d.id}">
+          <span class="num">DAY 0${idx + 1} · 8/${parseInt(d.num, 10)}</span>
+          <span class="ico">${d.ico}</span>
+          <h3>${d.short}</h3>
+          <p>${d.pill}</p>
+        </a>`;
+      }).join('');
+      document.getElementById('summary-tiles').innerHTML = tilesHtml;
+
+      // Day Cards
+      const cardsHtml = p.days.map(d => {
+        const cls = d.theme ? `${d.theme}-day` : '';
+        const eventsHtml = d.events.map(ev => {
+          const evCls = ev.tus ? 'event tus-ev' : (ev.major ? 'event major' : 'event');
+          const badge = ev.badge ? `<span class="merge-badge">${ev.badge}</span>` : '';
+          return `<div class="${evCls}">
+            <div class="when">${ev.when}</div>
+            <span class="dot"></span>
+            <div class="what"><strong>${ev.title}${badge}</strong><p>${ev.desc}</p></div>
+          </div>`;
+        }).join('');
+        const linksHtml = (d.links && d.links.length)
+          ? `<div class="side-links">${d.links.map(l => `<a target="_blank" rel="noopener" href="${l.url}">${l.label}</a>`).join('')}</div>`
+          : '';
+        return `<article class="day ${cls}" id="card-${d.id}">
+          <div class="day-head">
+            <div class="day-number"><small>AUG</small><strong>${d.num}</strong></div>
+            <div><div class="date">${d.date}</div><h3>${d.title}</h3><p>${d.desc}</p></div>
+            <span class="pill">${d.pill}</span>
+          </div>
+          <div class="day-body">
+            <div class="timeline">${eventsHtml}</div>
+            <aside class="side-stack">
+              <div class="side">
+                <div class="side-title">${d.tipTitle}</div>
+                <p>${d.tip}</p>
+                ${linksHtml}
+              </div>
+              <div class="rain-box">
+                <div class="rain-title">☔ 雨天備案</div>
+                <p>${d.rain}</p>
+              </div>
+            </aside>
+          </div>
+        </article>`;
+      }).join('');
+      document.getElementById('itinerary-container').innerHTML = cardsHtml;
+
+      // Budget
+      const b = p.budget;
+      document.getElementById('budget-title').textContent = b.title;
+      document.getElementById('budget-label').textContent = b.label;
+      document.getElementById('budget-total').textContent = b.total;
+      document.getElementById('budget-target').textContent = b.target;
+      document.getElementById('budget-sub').textContent = b.sub;
+      document.getElementById('budget-foot').textContent = b.foot;
+      document.getElementById('budget-tbody').innerHTML = b.rows.map(r => `<tr><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td></tr>`).join('');
+    }
+
+    function switchPlan(planKey) {
+      ['plan1', 'plan2', 'alta', 'altb'].forEach(id => {
+        const btn = document.getElementById('btn-' + id);
+        if (btn) {
+          btn.classList.toggle('active', id === planKey);
+          btn.setAttribute('aria-selected', id === planKey);
+        }
+      });
+      renderPlan(planKey);
+      try { localStorage.setItem('toyamaKamikochiSelectedPlanV5', planKey); } catch (e) {}
+    }
+
+    function filterRoutes(routeKey, btn) {
+      document.querySelectorAll('.map-btn').forEach(b => b.classList.remove('active'));
+      if (btn) btn.classList.add('active');
+      document.querySelectorAll('.route-path').forEach(p => {
+        p.classList.toggle('dimmed', routeKey !== 'all' && p.dataset.route !== routeKey);
+      });
+      document.querySelectorAll('.route-label-group').forEach(l => {
+        l.classList.toggle('dimmed', routeKey !== 'all' && l.dataset.route !== routeKey);
+      });
+    }
+
+    (function init() {
+      let initialPlan = 'plan1';
+      try {
+        const saved = localStorage.getItem('toyamaKamikochiSelectedPlanV5');
+        if (plans[saved]) initialPlan = saved;
+      } catch (e) {}
+      switchPlan(initialPlan);
+
+      const checks = Array.from(document.querySelectorAll('[data-task]'));
+      const count = document.getElementById('doneCount');
+      const storeKey = 'toyamaKamikochi2027ChecklistV5';
+      let savedChecks = [];
+      try { savedChecks = JSON.parse(localStorage.getItem(storeKey) || '[]'); } catch (e) {}
+      checks.forEach(c => {
+        c.checked = savedChecks.indexOf(c.dataset.task) >= 0;
+        c.addEventListener('change', () => {
+          const selected = checks.filter(x => x.checked).map(x => x.dataset.task);
+          try { localStorage.setItem(storeKey, JSON.stringify(selected)); } catch (e) {}
+          updateCount();
+        });
+      });
+      function updateCount() {
+        count.textContent = '已完成 ' + checks.filter(x => x.checked).length + ' / ' + checks.length + ' 項';
+      }
+      updateCount();
+    })();
+  </script>
+</body>
+</html>
